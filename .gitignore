@@ -1,0 +1,41 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+/dist
+
+# logs
+*.log
+
+# env files
+.env*
+!.env.example
+
+# system files
+.DS_Store
+
+# binaries / compiled stuff
+*.node
+*.dll
+*.exe
+*.wasm
+
+# cache / temp
+.cache/
+tmp/
+
+# maps
+*.map
+
+# database / random runtime junk
+*.sst
+
+# archives
+*.zip
